@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Experiment - runtime data (logs, memory, auto-generated files)
+experiment.log
+memory_db.json
+SOUL.md
+
+# Real system prompts (contain user data / local paths)
+system_prompt.txt
+system_prompt_backup.txt
+
+# Experiment - copies and backups
+*soul*
+*.backup
+*.bak
+
+# Experiment - output/notes from agent runs
+experiment/*.txt
+experiment/*.json
+experiment/*.sh
+# But keep .example templates and directory structure
+!*.example
+!experiment/.gitkeep
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Logs
+*.log
